@@ -1,0 +1,22 @@
+
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Personal receipts
+DECBILLS/
+OUTPUT/
+
+# Generated documents
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# IDE files
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
