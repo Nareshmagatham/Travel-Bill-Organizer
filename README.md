@@ -1,14 +1,14 @@
-# December Travel Bill Organizer 🐍
+# December Travel Bill Organizer 
 
 An automated Python application that extracts travel dates from multiple receipt formats, validates them, sorts them chronologically, and merges them into a single reimbursement-ready PDF.
 
-## 🎯 Project Objective
+##  Project Objective
 
 Manually arranging travel receipts from multiple transportation providers is time-consuming and error-prone.
 
 This project automates the entire process using Python, OCR, date extraction, sorting algorithms, and PDF processing.
 
-## 🚀 Features
+##  Features
 
 - Extracts text from PDF receipts using PyMuPDF.
 - Extracts dates from Metro ticket images using Tesseract OCR.
@@ -26,7 +26,7 @@ This project automates the entire process using Python, OCR, date extraction, so
 - Generates a CSV report containing receipt sequence and metadata.
 - Preserves original source files.
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 | Technology | Purpose |
 |---|---|
@@ -39,7 +39,7 @@ This project automates the entire process using Python, OCR, date extraction, so
 | Regular Expressions | Date and time extraction |
 | CSV | Processing report |
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 DECEMBER-BILL-ORGANIZER/
@@ -53,7 +53,7 @@ DECEMBER-BILL-ORGANIZER/
 └── .gitignore
 ```
 
-## ⚙️ Installation
+##  Installation
 
 Clone the repository:
 
@@ -97,14 +97,14 @@ python main.py
 python merge_bills.py
 ```
 
-## 📄 Output
+##  Output
 
 The application generates:
 
 - `DECEMBER_2026_TRAVEL_BILLS.pdf` — Consolidated travel receipts.
 - `FINAL_BILL_ORDER.csv` — Chronological receipt-processing report.
 
-## 📅 Sorting Logic
+## Sorting Logic
 
 Primary sorting: Travel date, ascending.
 
@@ -114,11 +114,11 @@ Metro → Rapido → Uber.
 
 Metro uses the Issued On date for sorting.
 
-## 🔒 Data Privacy
+## Data Privacy
 
 Personal receipts and generated reimbursement documents are excluded from version control.
 
-## 👨‍💻 Author
+## Author
 
 Naresh Babu Magatham
 
